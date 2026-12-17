@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="CourseHub">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="0.6" stop-color="#0f172a"/><stop offset="1" stop-color="#131a2e"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#34d399" stop-opacity="0.30"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="28" fill="url(#dots)"/>
+<circle cx="1080" cy="40" r="300" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="298" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="1150" y="252" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="170" font-weight="800" fill="#34d399" fill-opacity="0.10">01</text>
+<rect x="56" y="52" width="6" height="196" rx="3" fill="#34d399"/>
+<text x="84" y="76" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#34d399">PROJECT 01 · JAVA BACKEND</text>
+<text x="84" y="134" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="46" font-weight="800" fill="#ffffff">CourseHub</text>
+<text x="84" y="170" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">教务选课管理系统</text>
+<text x="84" y="204" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" fill="#94a3b8">Spring Boot 3 + MyBatis + MySQL + Shiro，三层权限、协同过滤推荐、账号体系与审计日志</text>
+<rect x="84" y="228" width="149" height="34" rx="17" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.38"/><text x="158.5" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">51 业务 Java 类</text><rect x="245" y="228" width="78" height="34" rx="17" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.38"/><text x="284.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">9 张表</text><rect x="335" y="228" width="114" height="34" rx="17" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.38"/><text x="392.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">24 页面模板</text><rect x="461" y="228" width="121" height="34" rx="17" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.38"/><text x="521.5" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">24 条 JUnit</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="姜鸿鑫 - Java 后端 · AI 应用 · 测试开发">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="0.55" stop-color="#111a2e"/><stop offset="1" stop-color="#171233"/></linearGradient>
+<radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.32"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#34d399" stop-opacity="0.20"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="28" fill="url(#dots)"/>
+<circle cx="140" cy="20" r="270" fill="url(#g1)"/>
+<circle cx="1060" cy="300" r="320" fill="url(#g2)"/>
+<circle cx="600" cy="340" r="230" fill="url(#g3)"/>
+<rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="72" y="86" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" font-weight="700" letter-spacing="5" fill="#7dd3fc">HELLO, I AM</text>
+<text x="72" y="168" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="68" font-weight="800" fill="#ffffff">姜鸿鑫</text>
+<rect x="72" y="188" width="64" height="4" rx="2" fill="#38bdf8"/>
+<text x="72" y="228" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="24" font-weight="600" fill="#dbeafe">Java 后端 · AI 应用（RAG / Agent）· 测试开发</text>
+<text x="72" y="268" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" fill="#94a3b8">@mcqtcy  ·  黑龙江八一农垦大学 · 计算机科学与技术 2028 届</text>
+<rect x="760" y="52" width="380" height="216" rx="20" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+<text x="786" y="88" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#94a3b8">PROJECT MAP</text>
+<circle cx="794" cy="123" r="5" fill="#34d399"/>
+<text x="810" y="128" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="16" font-weight="700" fill="#ffffff">CourseHub<tspan font-size="13" font-weight="400" fill="#94a3b8">   Java 后端</tspan></text>
+<circle cx="794" cy="159" r="5" fill="#fbbf24"/>
+<text x="810" y="164" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="16" font-weight="700" fill="#ffffff">BananaVision_Lab<tspan font-size="13" font-weight="400" fill="#94a3b8">   CV / 数据</tspan></text>
+<circle cx="794" cy="195" r="5" fill="#38bdf8"/>
+<text x="810" y="200" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="16" font-weight="700" fill="#ffffff">ProjectQA_RAG<tspan font-size="13" font-weight="400" fill="#94a3b8">   RAG / Agent</tspan></text>
+<circle cx="794" cy="231" r="5" fill="#fb7185"/>
+<text x="810" y="236" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="16" font-weight="700" fill="#ffffff">BloodBullet_Game<tspan font-size="13" font-weight="400" fill="#94a3b8">   游戏 / 测试</tspan></text>
+</svg>

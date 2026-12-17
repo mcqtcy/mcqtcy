@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="BloodBullet_Game">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="0.6" stop-color="#0f172a"/><stop offset="1" stop-color="#131a2e"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fb7185" stop-opacity="0.30"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="28" fill="url(#dots)"/>
+<circle cx="1080" cy="40" r="300" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="298" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="1150" y="252" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="170" font-weight="800" fill="#fb7185" fill-opacity="0.10">04</text>
+<rect x="56" y="52" width="6" height="196" rx="3" fill="#fb7185"/>
+<text x="84" y="76" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#fb7185">PROJECT 04 · PYTHON / GAME</text>
+<text x="84" y="134" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="46" font-weight="800" fill="#ffffff">BloodBullet_Game</text>
+<text x="84" y="170" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">血弹 · 俯视角 Roguelike 射击</text>
+<text x="84" y="204" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" fill="#94a3b8">开枪消耗生命，击杀才能回血；数值全部外置 config.py，配表一致性校验与无头平衡测试</text>
+<rect x="84" y="228" width="100" height="34" rx="17" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.38"/><text x="134.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">14 个词条</text><rect x="196" y="228" width="100" height="34" rx="17" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.38"/><text x="246.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">32 条用例</text><rect x="308" y="228" width="114" height="34" rx="17" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.38"/><text x="365.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">12 条缺陷单</text><rect x="434" y="228" width="114" height="34" rx="17" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.38"/><text x="491.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">22 条自动化</text>
+</svg>

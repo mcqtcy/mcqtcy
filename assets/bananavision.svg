@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="BananaVision_Lab">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="0.6" stop-color="#0f172a"/><stop offset="1" stop-color="#131a2e"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.30"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="28" fill="url(#dots)"/>
+<circle cx="1080" cy="40" r="300" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="298" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="1150" y="252" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="170" font-weight="800" fill="#fbbf24" fill-opacity="0.10">02</text>
+<rect x="56" y="52" width="6" height="196" rx="3" fill="#fbbf24"/>
+<text x="84" y="76" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#fbbf24">PROJECT 02 · PYTHON / CV / DATA</text>
+<text x="84" y="134" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="46" font-weight="800" fill="#ffffff">BananaVision_Lab</text>
+<text x="84" y="170" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">数据标注质检与模型部署</text>
+<text x="84" y="204" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" fill="#94a3b8">YOLOv8 训练与 ONNX 部署，FastAPI / Java 双栈推理，SQLite 数仓与端到端数据流水线</text>
+<rect x="84" y="228" width="108" height="34" rx="17" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.38"/><text x="138.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">104 张图像</text><rect x="204" y="228" width="168" height="34" rx="17" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.38"/><text x="288.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">误报 23.1% → 7.7%</text><rect x="384" y="228" width="129" height="34" rx="17" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.38"/><text x="448.5" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">35 条 pytest</text><rect x="525" y="228" width="86" height="34" rx="17" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.38"/><text x="568.0" y="250" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">CI 全绿</text>
+</svg>
