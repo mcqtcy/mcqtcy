@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="姜鸿鑫 · Java 后端 · AI 应用 · 测试开发">
+  <img src="https://mcqtcy.github.io/mcqtcy/assets/banner.svg" width="100%" alt="姜鸿鑫 · Java 后端 · AI 应用 · 测试开发">
 </div>
 
 <div align="center">
@@ -33,7 +33,7 @@
 ## 精选项目
 
 <a href="https://github.com/mcqtcy/CourseHub">
-  <img src="assets/coursehub.svg" width="100%" alt="CourseHub · 教务选课管理系统">
+  <img src="https://mcqtcy.github.io/mcqtcy/assets/coursehub.svg" width="100%" alt="CourseHub · 教务选课管理系统">
 </a>
 
 [![CI](https://github.com/mcqtcy/CourseHub/actions/workflows/ci.yml/badge.svg)](https://github.com/mcqtcy/CourseHub/actions/workflows/ci.yml) [**CourseHub · 教务选课管理系统**](https://github.com/mcqtcy/CourseHub) — Spring Boot 3 + MyBatis + MySQL + Shiro 的服务端渲染管理系统，覆盖课程、教师、学生、成绩、选课五块业务。
@@ -48,7 +48,7 @@
 <br>
 
 <a href="https://github.com/mcqtcy/BananaVision_Lab">
-  <img src="assets/bananavision.svg" width="100%" alt="BananaVision_Lab · 数据标注质检与模型部署">
+  <img src="https://mcqtcy.github.io/mcqtcy/assets/bananavision.svg" width="100%" alt="BananaVision_Lab · 数据标注质检与模型部署">
 </a>
 
 [![CI](https://github.com/mcqtcy/BananaVision_Lab/actions/workflows/ci.yml/badge.svg)](https://github.com/mcqtcy/BananaVision_Lab/actions/workflows/ci.yml) [**BananaVision_Lab · 数据标注质检与模型部署**](https://github.com/mcqtcy/BananaVision_Lab) — 以 104 张香蕉图像（四类各 26 张）为样本，打通「半自动标注 → 质检 → 训练评估 → 接口部署 → 数据分析」的完整链路。
@@ -63,7 +63,7 @@
 <br>
 
 <a href="https://github.com/mcqtcy/ProjectQA_RAG">
-  <img src="assets/projectqa-rag.svg" width="100%" alt="ProjectQA_RAG · 零依赖文档检索问答">
+  <img src="https://mcqtcy.github.io/mcqtcy/assets/projectqa-rag.svg" width="100%" alt="ProjectQA_RAG · 零依赖文档检索问答">
 </a>
 
 [![CI](https://github.com/mcqtcy/ProjectQA_RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/mcqtcy/ProjectQA_RAG/actions/workflows/ci.yml) [**ProjectQA_RAG · 零依赖文档检索问答**](https://github.com/mcqtcy/ProjectQA_RAG) — 把三个项目的 13 份 Markdown 文档（128 条切片）做成可检索的知识库，回答始终带出处（文件 > 小节）。
@@ -78,7 +78,7 @@
 <br>
 
 <a href="https://github.com/mcqtcy/BloodBullet_Game">
-  <img src="assets/bloodbullet.svg" width="100%" alt="BloodBullet_Game · 血弹 Roguelike 射击">
+  <img src="https://mcqtcy.github.io/mcqtcy/assets/bloodbullet.svg" width="100%" alt="BloodBullet_Game · 血弹 Roguelike 射击">
 </a>
 
 [![CI](https://github.com/mcqtcy/BloodBullet_Game/actions/workflows/ci.yml/badge.svg)](https://github.com/mcqtcy/BloodBullet_Game/actions/workflows/ci.yml) [**BloodBullet_Game · 血弹 Roguelike 射击**](https://github.com/mcqtcy/BloodBullet_Game) — Python + pygame-ce 的俯视角 Roguelike 射击游戏：**开枪消耗生命，击杀才能回血**，生命值同时是弹药池。
